@@ -1,7 +1,7 @@
 {
-  "registryDate": "2026-11-20",
+  "registryDate": "2026-11-27",
   "source": "https://registry.faa.gov/database/ReleasableAircraft.zip",
-  "downloadedAt": "2026-11-23T14:06:16.047580+00:00",
+  "downloadedAt": "2026-11-30T14:06:23.308120+00:00",
   "fleet": [
     {
       "registration": "N301AX",
