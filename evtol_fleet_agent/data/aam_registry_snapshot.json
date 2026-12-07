@@ -1,7 +1,7 @@
 {
-  "registryDate": "2026-11-27",
+  "registryDate": "2026-12-04",
   "source": "https://registry.faa.gov/database/ReleasableAircraft.zip",
-  "downloadedAt": "2026-11-30T14:06:23.308120+00:00",
+  "downloadedAt": "2026-12-07T14:06:02.833706+00:00",
   "fleet": [
     {
       "registration": "N301AX",
@@ -466,6 +466,120 @@
       "registrationState": "CA",
       "certificateIssueDate": "20260311",
       "expirationDate": "20330331"
+    }
+  ],
+  "candidates": [
+    {
+      "registration": "N2264M",
+      "manufacturer": "Archer",
+      "faaManufacturer": "PIPER",
+      "model": "PA-28-181",
+      "statusCode": "V",
+      "reason": "registrant"
+    },
+    {
+      "registration": "N3791Q",
+      "manufacturer": "Archer",
+      "faaManufacturer": "PIPER",
+      "model": "PA-28-181",
+      "statusCode": "V",
+      "reason": "registrant"
+    },
+    {
+      "registration": "N39610",
+      "manufacturer": "Archer",
+      "faaManufacturer": "PIPER",
+      "model": "PA-28-181",
+      "statusCode": "V",
+      "reason": "registrant"
+    },
+    {
+      "registration": "N5170J",
+      "manufacturer": "Archer",
+      "faaManufacturer": "PIPER",
+      "model": "PA-32R-301",
+      "statusCode": "V",
+      "reason": "registrant"
+    },
+    {
+      "registration": "N6196J",
+      "manufacturer": "Archer",
+      "faaManufacturer": "PIPER",
+      "model": "PA-28-181",
+      "statusCode": "V",
+      "reason": "registrant"
+    },
+    {
+      "registration": "N846RS",
+      "manufacturer": "Archer",
+      "faaManufacturer": "SHORT BROTHERS PLC",
+      "model": "S312 TUCANO T MK1",
+      "statusCode": "V",
+      "reason": "registrant"
+    },
+    {
+      "registration": "N5378G",
+      "manufacturer": "Electra",
+      "faaManufacturer": "HELIO",
+      "model": "H-295",
+      "statusCode": "V",
+      "reason": "registrant"
+    },
+    {
+      "registration": "N101XW",
+      "manufacturer": "Joby",
+      "faaManufacturer": "CESSNA",
+      "model": "208B",
+      "statusCode": "V",
+      "reason": "registrant"
+    },
+    {
+      "registration": "N162SA",
+      "manufacturer": "Joby",
+      "faaManufacturer": "CESSNA",
+      "model": "208B",
+      "statusCode": "V",
+      "reason": "registrant"
+    },
+    {
+      "registration": "N228GM",
+      "manufacturer": "Joby",
+      "faaManufacturer": "GORDON A COMFORT",
+      "model": "VANS RV-8",
+      "statusCode": "V",
+      "reason": "registrant"
+    },
+    {
+      "registration": "N736JA",
+      "manufacturer": "Joby",
+      "faaManufacturer": "VANS AIRCRAFT INC",
+      "model": "RV-12IS",
+      "statusCode": "V",
+      "reason": "registrant"
+    },
+    {
+      "registration": "N737JA",
+      "manufacturer": "Joby",
+      "faaManufacturer": "VANS AIRCRAFT INC",
+      "model": "RV-12IS",
+      "statusCode": "V",
+      "reason": "registrant"
+    },
+    {
+      "registration": "N827UR",
+      "manufacturer": "Joby",
+      "faaManufacturer": "CIRRUS DESIGN CORP",
+      "model": "SR22",
+      "statusCode": "V",
+      "reason": "registrant"
+    },
+    {
+      "registration": "N831JY",
+      "manufacturer": "Joby",
+      "faaManufacturer": "PILATUS AIRCRAFT LTD",
+      "model": "PC-12/47",
+      "statusCode": "V",
+      "reason": "registrant"
     }
   ]
 }
