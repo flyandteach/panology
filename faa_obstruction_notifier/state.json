@@ -1,6 +1,6 @@
 {
   "2026-ANM-1840-OE": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "display_status": "Evaluating (HLD-Eval)",
     "history": [
       {
@@ -8,12 +8,11 @@
         "status_code": "HLD-Eval"
       }
     ],
-    "last_checked": "2026-12-01T14:07:26Z",
-    "last_error": "unexpected HTTP 503",
+    "last_checked": "2026-12-09T00:30:22Z",
     "status_code": "HLD-Eval"
   },
   "2026-ANM-1841-OE": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 0,
     "display_status": "Evaluating (HLD-Eval)",
     "history": [
       {
@@ -21,12 +20,11 @@
         "status_code": "HLD-Eval"
       }
     ],
-    "last_checked": "2026-12-01T14:07:26Z",
-    "last_error": "unexpected HTTP 503",
+    "last_checked": "2026-12-09T00:30:22Z",
     "status_code": "HLD-Eval"
   },
   "2026-ANM-456-OE": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "display_status": "Pending (NPF)",
     "history": [
       {
@@ -34,12 +32,12 @@
         "status_code": "NPF"
       }
     ],
-    "last_checked": "2026-12-01T14:07:25Z",
-    "last_error": "unexpected HTTP 503",
+    "last_checked": "2026-12-09T00:30:22Z",
+    "last_error": "could not find a <statusCode> element in the response (the FAA endpoint may have changed format)",
     "status_code": "NPF"
   },
   "2026-ANM-457-OE": {
-    "consecutive_failures": 2,
+    "consecutive_failures": 3,
     "display_status": "Pending (NPF)",
     "history": [
       {
@@ -47,8 +45,8 @@
         "status_code": "NPF"
       }
     ],
-    "last_checked": "2026-12-01T14:07:25Z",
-    "last_error": "unexpected HTTP 503",
+    "last_checked": "2026-12-09T00:30:22Z",
+    "last_error": "could not find a <statusCode> element in the response (the FAA endpoint may have changed format)",
     "status_code": "NPF"
   }
 }
