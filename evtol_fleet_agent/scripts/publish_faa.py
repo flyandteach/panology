@@ -18,6 +18,7 @@ SCOPE = {
     "JOBY AERO": "Joby",
     "ARCHER AVIATION": "Archer",
     "BETA TECHNOLOGIES": "BETA",
+    "BETA AIR": "BETA",
     "ELECTRA AERO": "Electra",
     "PIVOTAL AERO": "Pivotal",
     "OPENER": "Pivotal",
