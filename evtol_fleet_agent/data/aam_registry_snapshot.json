@@ -1,7 +1,7 @@
 {
-  "registryDate": "2026-12-14",
+  "registryDate": "2026-12-17",
   "source": "https://registry.faa.gov/database/ReleasableAircraft.zip",
-  "downloadedAt": "2026-12-15T11:06:46.681896+00:00",
+  "downloadedAt": "2026-12-21T14:05:13.231450+00:00",
   "fleet": [
     {
       "registration": "N301AX",
@@ -100,6 +100,22 @@
       "expirationDate": "20330831"
     },
     {
+      "registration": "N250UT",
+      "serialNumber": "001",
+      "manufacturer": "BETA",
+      "faaManufacturer": "BETA AIR LLC",
+      "model": "ALIA-250",
+      "year": "2019",
+      "statusCode": "V",
+      "icao24": "a25952",
+      "certification": "4156",
+      "aircraftTypeCode": "O",
+      "engineTypeCode": "10",
+      "registrationState": "VT",
+      "certificateIssueDate": "20191015",
+      "expirationDate": "20291031"
+    },
+    {
       "registration": "N250XT",
       "serialNumber": "BTV21V-0001",
       "manufacturer": "BETA",
@@ -114,6 +130,22 @@
       "registrationState": "VT",
       "certificateIssueDate": "20250409",
       "expirationDate": "20320430"
+    },
+    {
+      "registration": "N251UT",
+      "serialNumber": "002",
+      "manufacturer": "BETA",
+      "faaManufacturer": "BETA AIR LLC",
+      "model": "ALIA-250",
+      "year": "2021",
+      "statusCode": "V",
+      "icao24": "a25d09",
+      "certification": "4156",
+      "aircraftTypeCode": "O",
+      "engineTypeCode": "10",
+      "registrationState": "VT",
+      "certificateIssueDate": "20210716",
+      "expirationDate": "20280731"
     },
     {
       "registration": "N314LC",
