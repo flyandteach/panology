@@ -1,7 +1,7 @@
 {
-  "registryDate": "2026-12-17",
+  "registryDate": "2026-12-25",
   "source": "https://registry.faa.gov/database/ReleasableAircraft.zip",
-  "downloadedAt": "2026-12-21T14:05:13.231450+00:00",
+  "downloadedAt": "2026-12-28T14:05:43.873736+00:00",
   "fleet": [
     {
       "registration": "N301AX",
@@ -76,7 +76,7 @@
       "year": "2025",
       "statusCode": "V",
       "icao24": "a1c889",
-      "certification": "4156",
+      "certification": "41356",
       "aircraftTypeCode": "4",
       "engineTypeCode": "10",
       "registrationState": "VT",
@@ -188,7 +188,7 @@
       "year": "2025",
       "statusCode": "V",
       "icao24": "a4b19c",
-      "certification": "4156",
+      "certification": "41356",
       "aircraftTypeCode": "4",
       "engineTypeCode": "10",
       "registrationState": "VT",
